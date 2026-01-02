@@ -1,0 +1,64 @@
+Script started. Reading CSV file...
+File read. Lines: 6008
+Parsed 81 buses and 85 routes.
+Starting upload...
+DONE_SUCCESS
+Script started. Reading CSV file...
+File read. Lines: 6008
+Parsed 81 buses and 85 routes.
+Starting simplified upload...
+Error during upload: 7 PERMISSION_DENIED: Cloud Firestore API has not been used in project login-authentication-e37d3 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=login-authentication-e37d3 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+FATAL: 7 PERMISSION_DENIED: Cloud Firestore API has not been used in project login-authentication-e37d3 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/firestore.googleapis.com/overview?project=login-authentication-e37d3 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+Script started. Reading CSV file...
+File read. Lines: 6008
+Parsed 81 buses and 85 routes.
+Starting simplified upload...
+Uploaded 81 buses.
+Uploaded 85 routes.
+VERIFICATION: Database now has 79 buses.
+DONE_SUCCESS
+Script started. Reading CSV file...
+File read. Lines: 6008
+Parsed 81 buses and 85 routes.
+Starting simplified upload...
+Uploaded 81 buses.
+Uploaded 85 routes.
+VERIFICATION: Database now has 79 buses.
+DONE_SUCCESS
+Script started. Reading CSV file...
+File read. Lines: 6008
+Parsed 81 buses and 85 routes.
+Starting simplified upload...
+Uploaded 81 buses.
+Uploaded 85 routes.
+VERIFICATION: Database now has 79 buses.
+DONE_SUCCESS
+Script started. Reading CSV file...
+File read. Lines: 6008
+Parsed 81 buses and 81 unique routes.
+Starting upload to Firestore...
+Uploaded 81 buses.
+Uploaded 81 routes with bus references.
+VERIFICATION: 79 buses and 166 routes uploaded successfully.
+DONE_SUCCESS
+Script started. Reading CSV file...
+File read. Lines: 6008
+Starting upload to Firestore...
+Uploaded 81 buses.
+Uploaded 247 routes with bus references.
+VERIFICATION: 79 buses and 223 routes uploaded successfully.
+DONE_SUCCESS
+Script started. Reading CSV file...
+File read. Lines: 6008
+Starting upload to Firestore...
+Uploaded 81 buses.
+Uploaded 247 routes with bus references.
+VERIFICATION: 79 buses and 138 routes uploaded successfully.
+DONE_SUCCESS
+Script started. Reading CSV file...
+File read. Lines: 6008
+Starting upload to Firestore...
+Uploaded 81 buses.
+Uploaded 247 routes with bus references.
+VERIFICATION: 79 buses and 138 routes uploaded successfully.
+DONE_SUCCESS

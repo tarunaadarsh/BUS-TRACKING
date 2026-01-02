@@ -1,0 +1,668 @@
+ROUTE NO: 1 ENNORE
+5.3
+Ennore Bus stop
+5.35
+Ernavoor
+5.38
+Left gate
+5.38
+Winco nagar metro
+5.42
+Ajax bus stop
+5.45
+Pariyar nagar
+5.46
+Theradi market
+5.48
+Ellai Amman kovil
+5.5
+Tollgate bus stand
+5.52
+N4 Beach
+5.55
+KASIMEDU SIGNAL
+6
+Kalmandabam police station
+6.03
+Royapuram
+6.05
+THAMBU CHETTY BUS STOP
+6.08
+Mannady bus stop
+6.08
+Beach station
+6.08
+HP PETROL BUNK
+
+ROUTE NO: 2 TANDIARPET
+5.4
+Pattinattar temple
+5.45
+LAKSHMI KOVIL BUS STOP
+5.48
+Agarwal eye hospital opp.
+5.5
+Tondiarpet Depot
+5.52
+Apollo Hospital, Tondiarapet
+5.49
+Tondiarpet Metro
+5.5
+TONDIARPET IOC
+5.52
+Maharani
+5.54
+SINGAPURE
+5.56
+BARTH THEARE
+6.14
+Dina Thanthi
+6.25
+Aminjikarai signal
+
+ROUTE NO: 3 MINT
+5.4
+H8 POLICE STATION
+5.42
+KALADIPET METOR
+6
+MINT CLOCK TOWER
+6.05
+KONDITOPE
+6.1
+CHOOLAI POST OFFICE
+6.15
+Saravana stores
+6.2
+NEHRU PARK
+6.25
+KILPAUK
+6.3
+PACHAIYAPA COLLEGE
+
+ROUTE NO: 4 MANALI
+5.35
+Manali Market
+5.35
+MATHUR
+5.4
+Madhavaram Milk Colony
+5.45
+Arul Nagar Bus Stop
+
+ROUTE NO: 5 PERAMBUR
+5.5
+B.B Road
+5.5
+Don Bosco bus stop
+5.5
+Lakshmi amma Kovil
+5.5
+Sr tea shop
+5.5
+Pazhamudir cholai
+5.55
+PERAMBUR BUS DEPOT
+6
+Mangalapuram
+6
+Ambekar nagar
+6
+RELEIENCE SMART
+6.05
+Perambur Bus Stand
+6.05
+K1 police station
+6.05
+Gandhi Statue
+6.05
+Near S2 Perambur
+6.05
+Venus
+6.1
+Agaram
+6.15
+Moogambigai
+
+ROUTE NO: 6 
+5.4
+Vinayagapuram kolathur retteri
+6.1
+Periyar Nagar EB
+6.1
+G.k.m colony
+6.1
+Everwin school
+6.15
+Welding shop
+6.2
+MOOGAM BIGAI
+
+ROUTE NO: 7 PERAVALUR
+6.05
+Donbosco peravallur
+6.05
+Peravallur
+6.05
+Srinivasa bakery
+6.15
+Thathankuppam
+6.15
+Puthagaram Kolathur chennai 99
+6.2
+Lucas padi
+6.2
+padi flyover
+6.2
+Anna Nagar West Depot
+6.2
+Thirumangalam
+
+ROUTE NO: 8 RETTERI
+6.15
+Retteri
+6.16
+Senthil nagar
+
+ROUTE NO: 9 KKD NAGAR
+5.35
+K.K.D Nagar Bus Stand
+5.35
+Kodungaiyur
+
+ROUTE NO: 10 AYANAVARAM
+6.05
+Sayani Complex
+6.08
+Noor hotel
+6.1
+Joint office
+6.12
+Railway quarters
+6.15
+ICF
+6.15
+Villivakkam Bus stop
+6.15
+Kallukadai bus stop
+6.15
+Nadhamuni theatre
+6.15
+Kalpana hotel
+6.15
+Villivakkam
+
+ROUTE NO: 11 ICF
+6.15
+ICF Mahal
+6.15
+Thiruvalluvar Mahal Opposite
+6.15
+K4 Police Station
+6.15
+Bougainvillea park
+6.18
+Kaveri Nagar Bus stop
+6.18
+L BLOCK STOP
+6.2
+Chindhamani GIRYAS BUS STOP
+6.2
+shainthi colony signal
+6.2
+Dindigul thalapakatti
+6.2
+Bharat petrol bunk stop
+6.25
+Shanthi Colony 12TH AVAINU
+6.25
+SHANTHI COLONY POLICE BOOTH
+6.3
+VR mall
+
+ROUTE NO: 12 AMINJIKARAI
+6.2
+Skywalk
+6.2
+SKY ONE
+6.2
+NSK Nagar
+6.2
+Arumbakkam
+6.2
+D.G Vaishnava college
+6.2
+Panchali amman koil
+6.45
+Rohini theatre metro
+6.46
+Nerkundram
+
+ROUTE NO: 13 KORATUR
+6.1
+Telephone exchange
+
+ROUTE NO: 14 
+6.28
+DAV school
+6.28
+Vellamal signal
+6.32
+MMM signal
+6.34
+VARIET CENTER
+6.35
+Dharma fancy
+6.37
+Masoodhi
+
+ROUTE NO: 15 
+6.32
+GOLDEN PLATS
+6.35
+7H Bus Depo
+6.36
+GRACE SUPER MARKET
+6.37
+Ambedkar Ground
+6.38
+VELLAMAL WEST SCHOOL
+6.41
+Kovai Pazhamudhir
+
+ROUTE NO: 16 
+6.4
+DR Super Market
+6.42
+Chai wala
+6.44
+Velammal hall (SERVICE ROAD)
+
+ROUTE NO: 17 AYAPAKKAM
+6.15
+Athipet
+6.2
+Cake One Bakery Shop
+6.2
+Ayappakkam Water Tank
+6.2
+icf colony junction
+6.2
+Ayapakkam
+6.22
+Ganga sweets
+6.25
+ICMR
+6.26
+Baba Kovil Stop
+6.3
+Ayapakkam EB
+6.3
+Chelli amman kovil
+6.35
+Selvi Mahal
+6.35
+Tonakale camp
+6.35
+Ganesh bhavan
+6.4
+kaduvetti bus stop
+
+ROUTE NO: 19 MADURAVAYAL
+6.45
+Maduravoyal MRG university
+6.5
+Maduravoyal ration shop
+6.55
+Maduravoyal market
+6.55
+Maduravoyal ARIKARAI
+7
+Velapanchavadi
+7
+ACS Medical College
+7
+Saveetha Dental College
+7.05
+Parivakkam
+7.05
+Malayambakkam
+
+ROUTE NO: 20 VANAGARAM
+6.5
+Vanagaram BUS STOP
+6.54
+Vanagaram SIGNAL
+6.56
+VELAPANchavadi
+6.58
+AGS COLLEGE
+7
+PARIVAKKAM SIGNAL
+7.02
+Poonamallee SERVICE ROAD
+7.06
+Malayambakkam
+
+ROUTE NO: 21 PADIYANALLUR
+6
+Padiyanallur
+6.05
+REDHILLS
+6.1
+VADAKARAI SIGNAL
+6.15
+Kavangarai
+6.16
+Puzhal Jail Bus Stop
+6.17
+camp- puzhal
+6.2
+Velammal engineering college
+6.25
+Shanmugapuram
+
+ROUTE NO: 22 SURAPET
+6.2
+Surapet bus stand
+6.3
+Kallikuppam
+6.3
+WIRELESS
+6.35
+Pudur Bus Stop
+
+ROUTE NO: 23 PUDUR
+6.3
+PUDUR
+6.3
+ORAGADAM
+6.4
+Ambattur OT
+
+ROUTE NO: 71 PORUR
+6.3
+Ambattur , Canara bank
+6.35
+Ambattur OT
+6.36
+Stedford hospital
+6.38
+Saraswati Nagar
+6.4
+Manikandapuram
+6.45
+Thirumulaivayol
+
+ROUTE NO: 25 MITNAMALLI
+5.5
+Morai
+6
+Palavedu Bridge
+6.05
+Mittanamalli
+6.1
+CRPF Gate
+6.18
+Vel Tech Junction
+6.19
+Kannadapalayam junction
+6.19
+NAZARETH COLLEGE
+6.2
+Kovilpadagai
+6.25
+Ajeya Stadium
+
+ROUTE NO: 26 TIRUMULAIVAYAL
+6.35
+THIRUMULLAIVOYAL BUS STOP
+6.37
+VAISHNAVI NAGAR
+6.4
+MURUGAPPA
+6.45
+Avadi bus depot
+6.48
+Kavarapalayam
+6.5
+Sekkadu STATUE
+6.52
+GJ HOSPITAL
+6.54
+Pattabiram MGR STATUE
+6.56
+GANDHI NAGAR
+6.58
+NEMILICHERI
+
+ROUTE NO: 27 AVADI CHECK POST
+6.4
+Ponnu Super Market
+6.42
+RAMARATHNA STOP
+6.43
+Avadi Check Post
+6.5
+Hindu college
+6.55
+Thandurai
+
+ROUTE NO: 28 AVADI
+6.4
+JB Estate
+6.42
+Moorthy Nagar
+6.43
+Govarthanagiri
+6.44
+Iyankullam
+6.45
+Kendriya Vihar paruthipattu(park)
+6.46
+MAX
+6.48
+Paruthipattu check post
+
+ROUTE NO: 29 TIRUVALLUR 1
+6.18
+COLLECTOR OFFICE
+6.2
+MIRA TH
+
+ROUTE NO: 30 TIRUVALLUR 2
+6.1
+GRT
+6.11
+LIC
+6.15
+Post office
+6.18
+Max
+6.2
+Old collector office
+6.22
+Kakkalur BUS STOP
+6.3
+SEVAPET
+6.32
+Kandhan kollai
+6.35
+AJWA BUS STOP
+6.37
+Veppambattu RAILWAY STATION
+
+ROUTE NO: 31 TIRUNIRAVUR
+6.4
+Veppambattu PULIIYA MARAM
+6.42
+Vela Theatre
+6.45
+Thiruninravur Railway Station
+6.47
+THIRUNIRAVUR GANDHI STATUE
+6.5
+PANDIYAN RICE MILL
+6.52
+Jaya School
+6.53
+PRAKASH NAGAR
+6.55
+NEMILICHERY
+
+ROUTE NO: 32 KANCHIPURAM 1
+6.05
+GEM NAGAR
+6.1
+Collector Office Bus Stop
+6.15
+Moongil Mandapam
+6.2
+Kanchipuram Bus stand
+6.25
+Pookadai chattiram
+6.28
+Kammala street
+6.3
+New railway station
+
+ROUTE NO: 33 KANCHIPURAM 2
+5.4
+Ayyangarkulam
+5.45
+Sevilimedu
+5.5
+Orikkai Bus Stop
+5.57
+Keeraimandapam
+
+ROUTE NO: 34 ARCOT
+5.3
+Arcot by pass
+5.35
+RANIPET
+5.35
+Muthukadai
+5.4
+Walajapet Bus stand
+5.42
+HOUSING BOARD
+5.45
+AAA COLLEGE
+5.5
+VEDAVALLI SCHOOL
+5.55
+Kaveripakkam
+6
+Ocheri
+6.05
+PERUNGUDI PAKKAM
+6.2
+VELLAIGATE
+6.25
+MEENAKSHI HOSPITAL
+6.35
+RAJAKULAM
+6.45
+SANTHAVELLORE
+6.5
+Sunguvachatram bus stop
+6.55
+Mambakkam sriperumbudur
+7
+VADAMANGALAM
+
+ROUTE NO: 35 PADAPAI
+6.5
+SLAMANGALAM
+6.55
+Padappai Bus Stop
+7
+MAINIMANGALAM
+7.05
+Mannivakkam junction
+7.1
+MUDICHUR PETROL BUNK
+7.12
+CSI CHURCH MUDICHUR
+7.15
+Mudichur attai company
+7.2
+Kishkindha
+7.22
+Tharkas
+
+ROUTE NO: 36 CHENGALPAT
+6
+Chengalpattu GH
+6.05
+Rattina Kinnaru
+6.1
+Chengalpet new bus stand
+6.13
+Chengalpet By-pass
+6.18
+Mahindra world city
+6.2
+Singaperumal koil
+6.25
+Thirutheri
+
+ROUTE NO: 37 MARAIMALAI NAGAR
+6.25
+Maraimalai Nagar Railway Station
+6.3
+Maraimalai Nagar
+6.32
+Kattankulathur bus stop
+6.35
+Potheri bus stop
+6.4
+VANDALUR HALL
+
+ROUTE NO: 38 GUDUVANCHERY
+6.3
+SRINIVASAPURAM
+6.35
+Guduvanchery
+6.39
+Urapakkam
+6.39
+Kilambakkam
+6.39
+Near Singapore Komalas
+6.39
+Ganapathy nagar
+6.4
+Urapakkam school bus stop
+6.4
+Vandalur Gate
+
+ROUTE NO: 39 KELAMPAKKAM
+6
+Navalur
+6.1
+Padur
+6.1
+Chettinad college
+6.15
+Kelambakkam signal
+6.16
+RAJINI STOP
+6.2
+PUDHUPAKKAM L BUS STOP
+6.28
+Polachery
+6.28
+Mambakkam bus stop
+6.32
+Keelakottiyur
+6.33
+Melakottaiyur bus stop
+6.35
+Kandigai
+6.4
+Tagore engineering college
+6.43
+Kolapakkam bus stop
+

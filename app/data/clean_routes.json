@@ -1,0 +1,1414 @@
+[
+  {
+    "routeNo": "1",
+    "routeName": "ENNORE",
+    "stops": [
+      {
+        "time": "5.3",
+        "name": "Ennore Bus stop"
+      },
+      {
+        "time": "5.35",
+        "name": "Ernavoor"
+      },
+      {
+        "time": "5.38",
+        "name": "Left gate"
+      },
+      {
+        "time": "5.38",
+        "name": "Winco nagar metro"
+      },
+      {
+        "time": "5.42",
+        "name": "Ajax bus stop"
+      },
+      {
+        "time": "5.45",
+        "name": "Pariyar nagar"
+      },
+      {
+        "time": "5.46",
+        "name": "Theradi market"
+      },
+      {
+        "time": "5.48",
+        "name": "Ellai Amman kovil"
+      },
+      {
+        "time": "5.5",
+        "name": "Tollgate bus stand"
+      },
+      {
+        "time": "5.52",
+        "name": "N4 Beach"
+      },
+      {
+        "time": "5.55",
+        "name": "KASIMEDU SIGNAL"
+      },
+      {
+        "time": "6",
+        "name": "Kalmandabam police station"
+      },
+      {
+        "time": "6.03",
+        "name": "Royapuram"
+      },
+      {
+        "time": "6.05",
+        "name": "THAMBU CHETTY BUS STOP"
+      },
+      {
+        "time": "6.08",
+        "name": "Mannady bus stop"
+      },
+      {
+        "time": "6.08",
+        "name": "Beach station"
+      },
+      {
+        "time": "6.08",
+        "name": "HP PETROL BUNK"
+      }
+    ]
+  },
+  {
+    "routeNo": "2",
+    "routeName": "TANDIARPET",
+    "stops": [
+      {
+        "time": "5.4",
+        "name": "Pattinattar temple"
+      },
+      {
+        "time": "5.45",
+        "name": "LAKSHMI KOVIL BUS STOP"
+      },
+      {
+        "time": "5.48",
+        "name": "Agarwal eye hospital opp."
+      },
+      {
+        "time": "5.5",
+        "name": "Tondiarpet Depot"
+      },
+      {
+        "time": "5.52",
+        "name": "Apollo Hospital, Tondiarapet"
+      },
+      {
+        "time": "5.49",
+        "name": "Tondiarpet Metro"
+      },
+      {
+        "time": "5.5",
+        "name": "TONDIARPET IOC"
+      },
+      {
+        "time": "5.52",
+        "name": "Maharani"
+      },
+      {
+        "time": "5.54",
+        "name": "SINGAPURE"
+      },
+      {
+        "time": "5.56",
+        "name": "BARTH THEARE"
+      },
+      {
+        "time": "6.14",
+        "name": "Dina Thanthi"
+      },
+      {
+        "time": "6.25",
+        "name": "Aminjikarai signal"
+      }
+    ]
+  },
+  {
+    "routeNo": "3",
+    "routeName": "MINT",
+    "stops": [
+      {
+        "time": "5.4",
+        "name": "H8 POLICE STATION"
+      },
+      {
+        "time": "5.42",
+        "name": "KALADIPET METOR"
+      },
+      {
+        "time": "6",
+        "name": "MINT CLOCK TOWER"
+      },
+      {
+        "time": "6.05",
+        "name": "KONDITOPE"
+      },
+      {
+        "time": "6.1",
+        "name": "CHOOLAI POST OFFICE"
+      },
+      {
+        "time": "6.15",
+        "name": "Saravana stores"
+      },
+      {
+        "time": "6.2",
+        "name": "NEHRU PARK"
+      },
+      {
+        "time": "6.25",
+        "name": "KILPAUK"
+      },
+      {
+        "time": "6.3",
+        "name": "PACHAIYAPA COLLEGE"
+      }
+    ]
+  },
+  {
+    "routeNo": "4",
+    "routeName": "MANALI",
+    "stops": [
+      {
+        "time": "5.35",
+        "name": "Manali Market"
+      },
+      {
+        "time": "5.35",
+        "name": "MATHUR"
+      },
+      {
+        "time": "5.4",
+        "name": "Madhavaram Milk Colony"
+      },
+      {
+        "time": "5.45",
+        "name": "Arul Nagar Bus Stop"
+      }
+    ]
+  },
+  {
+    "routeNo": "5",
+    "routeName": "PERAMBUR",
+    "stops": [
+      {
+        "time": "5.5",
+        "name": "B.B Road"
+      },
+      {
+        "time": "5.5",
+        "name": "Don Bosco bus stop"
+      },
+      {
+        "time": "5.5",
+        "name": "Lakshmi amma Kovil"
+      },
+      {
+        "time": "5.5",
+        "name": "Sr tea shop"
+      },
+      {
+        "time": "5.5",
+        "name": "Pazhamudir cholai"
+      },
+      {
+        "time": "5.55",
+        "name": "PERAMBUR BUS DEPOT"
+      },
+      {
+        "time": "6",
+        "name": "Mangalapuram"
+      },
+      {
+        "time": "6",
+        "name": "Ambekar nagar"
+      },
+      {
+        "time": "6",
+        "name": "RELEIENCE SMART"
+      },
+      {
+        "time": "6.05",
+        "name": "Perambur Bus Stand"
+      },
+      {
+        "time": "6.05",
+        "name": "K1 police station"
+      },
+      {
+        "time": "6.05",
+        "name": "Gandhi Statue"
+      },
+      {
+        "time": "6.05",
+        "name": "Near S2 Perambur"
+      },
+      {
+        "time": "6.05",
+        "name": "Venus"
+      },
+      {
+        "time": "6.1",
+        "name": "Agaram"
+      },
+      {
+        "time": "6.15",
+        "name": "Moogambigai"
+      }
+    ]
+  },
+  {
+    "routeNo": "6",
+    "routeName": "",
+    "stops": [
+      {
+        "time": "5.4",
+        "name": "Vinayagapuram kolathur retteri"
+      },
+      {
+        "time": "6.1",
+        "name": "Periyar Nagar EB"
+      },
+      {
+        "time": "6.1",
+        "name": "G.k.m colony"
+      },
+      {
+        "time": "6.1",
+        "name": "Everwin school"
+      },
+      {
+        "time": "6.15",
+        "name": "Welding shop"
+      },
+      {
+        "time": "6.2",
+        "name": "MOOGAM BIGAI"
+      }
+    ]
+  },
+  {
+    "routeNo": "7",
+    "routeName": "PERAVALUR",
+    "stops": [
+      {
+        "time": "6.05",
+        "name": "Donbosco peravallur"
+      },
+      {
+        "time": "6.05",
+        "name": "Peravallur"
+      },
+      {
+        "time": "6.05",
+        "name": "Srinivasa bakery"
+      },
+      {
+        "time": "6.15",
+        "name": "Thathankuppam"
+      },
+      {
+        "time": "6.15",
+        "name": "Puthagaram Kolathur chennai 99"
+      },
+      {
+        "time": "6.2",
+        "name": "Lucas padi"
+      },
+      {
+        "time": "6.2",
+        "name": "padi flyover"
+      },
+      {
+        "time": "6.2",
+        "name": "Anna Nagar West Depot"
+      },
+      {
+        "time": "6.2",
+        "name": "Thirumangalam"
+      }
+    ]
+  },
+  {
+    "routeNo": "8",
+    "routeName": "RETTERI",
+    "stops": [
+      {
+        "time": "6.15",
+        "name": "Retteri"
+      },
+      {
+        "time": "6.16",
+        "name": "Senthil nagar"
+      }
+    ]
+  },
+  {
+    "routeNo": "9",
+    "routeName": "KKD NAGAR",
+    "stops": [
+      {
+        "time": "5.35",
+        "name": "K.K.D Nagar Bus Stand"
+      },
+      {
+        "time": "5.35",
+        "name": "Kodungaiyur"
+      }
+    ]
+  },
+  {
+    "routeNo": "10",
+    "routeName": "AYANAVARAM",
+    "stops": [
+      {
+        "time": "6.05",
+        "name": "Sayani Complex"
+      },
+      {
+        "time": "6.08",
+        "name": "Noor hotel"
+      },
+      {
+        "time": "6.1",
+        "name": "Joint office"
+      },
+      {
+        "time": "6.12",
+        "name": "Railway quarters"
+      },
+      {
+        "time": "6.15",
+        "name": "ICF"
+      },
+      {
+        "time": "6.15",
+        "name": "Villivakkam Bus stop"
+      },
+      {
+        "time": "6.15",
+        "name": "Kallukadai bus stop"
+      },
+      {
+        "time": "6.15",
+        "name": "Nadhamuni theatre"
+      },
+      {
+        "time": "6.15",
+        "name": "Kalpana hotel"
+      },
+      {
+        "time": "6.15",
+        "name": "Villivakkam"
+      }
+    ]
+  },
+  {
+    "routeNo": "11",
+    "routeName": "ICF",
+    "stops": [
+      {
+        "time": "6.15",
+        "name": "ICF Mahal"
+      },
+      {
+        "time": "6.15",
+        "name": "Thiruvalluvar Mahal Opposite"
+      },
+      {
+        "time": "6.15",
+        "name": "K4 Police Station"
+      },
+      {
+        "time": "6.15",
+        "name": "Bougainvillea park"
+      },
+      {
+        "time": "6.18",
+        "name": "Kaveri Nagar Bus stop"
+      },
+      {
+        "time": "6.18",
+        "name": "L BLOCK STOP"
+      },
+      {
+        "time": "6.2",
+        "name": "Chindhamani GIRYAS BUS STOP"
+      },
+      {
+        "time": "6.2",
+        "name": "shainthi colony signal"
+      },
+      {
+        "time": "6.2",
+        "name": "Dindigul thalapakatti"
+      },
+      {
+        "time": "6.2",
+        "name": "Bharat petrol bunk stop"
+      },
+      {
+        "time": "6.25",
+        "name": "Shanthi Colony 12TH AVAINU"
+      },
+      {
+        "time": "6.25",
+        "name": "SHANTHI COLONY POLICE BOOTH"
+      },
+      {
+        "time": "6.3",
+        "name": "VR mall"
+      }
+    ]
+  },
+  {
+    "routeNo": "12",
+    "routeName": "AMINJIKARAI",
+    "stops": [
+      {
+        "time": "6.2",
+        "name": "Skywalk"
+      },
+      {
+        "time": "6.2",
+        "name": "SKY ONE"
+      },
+      {
+        "time": "6.2",
+        "name": "NSK Nagar"
+      },
+      {
+        "time": "6.2",
+        "name": "Arumbakkam"
+      },
+      {
+        "time": "6.2",
+        "name": "D.G Vaishnava college"
+      },
+      {
+        "time": "6.2",
+        "name": "Panchali amman koil"
+      },
+      {
+        "time": "6.45",
+        "name": "Rohini theatre metro"
+      },
+      {
+        "time": "6.46",
+        "name": "Nerkundram"
+      }
+    ]
+  },
+  {
+    "routeNo": "13",
+    "routeName": "KORATUR",
+    "stops": [
+      {
+        "time": "6.1",
+        "name": "Telephone exchange"
+      }
+    ]
+  },
+  {
+    "routeNo": "14",
+    "routeName": "",
+    "stops": [
+      {
+        "time": "6.28",
+        "name": "DAV school"
+      },
+      {
+        "time": "6.28",
+        "name": "Vellamal signal"
+      },
+      {
+        "time": "6.32",
+        "name": "MMM signal"
+      },
+      {
+        "time": "6.34",
+        "name": "VARIET CENTER"
+      },
+      {
+        "time": "6.35",
+        "name": "Dharma fancy"
+      },
+      {
+        "time": "6.37",
+        "name": "Masoodhi"
+      }
+    ]
+  },
+  {
+    "routeNo": "15",
+    "routeName": "",
+    "stops": [
+      {
+        "time": "6.32",
+        "name": "GOLDEN PLATS"
+      },
+      {
+        "time": "6.35",
+        "name": "7H Bus Depo"
+      },
+      {
+        "time": "6.36",
+        "name": "GRACE SUPER MARKET"
+      },
+      {
+        "time": "6.37",
+        "name": "Ambedkar Ground"
+      },
+      {
+        "time": "6.38",
+        "name": "VELLAMAL WEST SCHOOL"
+      },
+      {
+        "time": "6.41",
+        "name": "Kovai Pazhamudhir"
+      }
+    ]
+  },
+  {
+    "routeNo": "16",
+    "routeName": "",
+    "stops": [
+      {
+        "time": "6.4",
+        "name": "DR Super Market"
+      },
+      {
+        "time": "6.42",
+        "name": "Chai wala"
+      },
+      {
+        "time": "6.44",
+        "name": "Velammal hall (SERVICE ROAD)"
+      }
+    ]
+  },
+  {
+    "routeNo": "17",
+    "routeName": "AYAPAKKAM",
+    "stops": [
+      {
+        "time": "6.15",
+        "name": "Athipet"
+      },
+      {
+        "time": "6.2",
+        "name": "Cake One Bakery Shop"
+      },
+      {
+        "time": "6.2",
+        "name": "Ayappakkam Water Tank"
+      },
+      {
+        "time": "6.2",
+        "name": "icf colony junction"
+      },
+      {
+        "time": "6.2",
+        "name": "Ayapakkam"
+      },
+      {
+        "time": "6.22",
+        "name": "Ganga sweets"
+      },
+      {
+        "time": "6.25",
+        "name": "ICMR"
+      },
+      {
+        "time": "6.26",
+        "name": "Baba Kovil Stop"
+      },
+      {
+        "time": "6.3",
+        "name": "Ayapakkam EB"
+      },
+      {
+        "time": "6.3",
+        "name": "Chelli amman kovil"
+      },
+      {
+        "time": "6.35",
+        "name": "Selvi Mahal"
+      },
+      {
+        "time": "6.35",
+        "name": "Tonakale camp"
+      },
+      {
+        "time": "6.35",
+        "name": "Ganesh bhavan"
+      },
+      {
+        "time": "6.4",
+        "name": "kaduvetti bus stop"
+      }
+    ]
+  },
+  {
+    "routeNo": "19",
+    "routeName": "MADURAVAYAL",
+    "stops": [
+      {
+        "time": "6.45",
+        "name": "Maduravoyal MRG university"
+      },
+      {
+        "time": "6.5",
+        "name": "Maduravoyal ration shop"
+      },
+      {
+        "time": "6.55",
+        "name": "Maduravoyal market"
+      },
+      {
+        "time": "6.55",
+        "name": "Maduravoyal ARIKARAI"
+      },
+      {
+        "time": "7",
+        "name": "Velapanchavadi"
+      },
+      {
+        "time": "7",
+        "name": "ACS Medical College"
+      },
+      {
+        "time": "7",
+        "name": "Saveetha Dental College"
+      },
+      {
+        "time": "7.05",
+        "name": "Parivakkam"
+      },
+      {
+        "time": "7.05",
+        "name": "Malayambakkam"
+      }
+    ]
+  },
+  {
+    "routeNo": "20",
+    "routeName": "VANAGARAM",
+    "stops": [
+      {
+        "time": "6.5",
+        "name": "Vanagaram BUS STOP"
+      },
+      {
+        "time": "6.54",
+        "name": "Vanagaram SIGNAL"
+      },
+      {
+        "time": "6.56",
+        "name": "VELAPANchavadi"
+      },
+      {
+        "time": "6.58",
+        "name": "AGS COLLEGE"
+      },
+      {
+        "time": "7",
+        "name": "PARIVAKKAM SIGNAL"
+      },
+      {
+        "time": "7.02",
+        "name": "Poonamallee SERVICE ROAD"
+      },
+      {
+        "time": "7.06",
+        "name": "Malayambakkam"
+      }
+    ]
+  },
+  {
+    "routeNo": "21",
+    "routeName": "PADIYANALLUR",
+    "stops": [
+      {
+        "time": "6",
+        "name": "Padiyanallur"
+      },
+      {
+        "time": "6.05",
+        "name": "REDHILLS"
+      },
+      {
+        "time": "6.1",
+        "name": "VADAKARAI SIGNAL"
+      },
+      {
+        "time": "6.15",
+        "name": "Kavangarai"
+      },
+      {
+        "time": "6.16",
+        "name": "Puzhal Jail Bus Stop"
+      },
+      {
+        "time": "6.17",
+        "name": "camp- puzhal"
+      },
+      {
+        "time": "6.2",
+        "name": "Velammal engineering college"
+      },
+      {
+        "time": "6.25",
+        "name": "Shanmugapuram"
+      }
+    ]
+  },
+  {
+    "routeNo": "22",
+    "routeName": "SURAPET",
+    "stops": [
+      {
+        "time": "6.2",
+        "name": "Surapet bus stand"
+      },
+      {
+        "time": "6.3",
+        "name": "Kallikuppam"
+      },
+      {
+        "time": "6.3",
+        "name": "WIRELESS"
+      },
+      {
+        "time": "6.35",
+        "name": "Pudur Bus Stop"
+      }
+    ]
+  },
+  {
+    "routeNo": "23",
+    "routeName": "PUDUR",
+    "stops": [
+      {
+        "time": "6.3",
+        "name": "PUDUR"
+      },
+      {
+        "time": "6.3",
+        "name": "ORAGADAM"
+      },
+      {
+        "time": "6.4",
+        "name": "Ambattur OT"
+      }
+    ]
+  },
+  {
+    "routeNo": "71",
+    "routeName": "PORUR",
+    "stops": [
+      {
+        "time": "6.3",
+        "name": "Ambattur , Canara bank"
+      },
+      {
+        "time": "6.35",
+        "name": "Ambattur OT"
+      },
+      {
+        "time": "6.36",
+        "name": "Stedford hospital"
+      },
+      {
+        "time": "6.38",
+        "name": "Saraswati Nagar"
+      },
+      {
+        "time": "6.4",
+        "name": "Manikandapuram"
+      },
+      {
+        "time": "6.45",
+        "name": "Thirumulaivayol"
+      }
+    ]
+  },
+  {
+    "routeNo": "25",
+    "routeName": "MITNAMALLI",
+    "stops": [
+      {
+        "time": "5.5",
+        "name": "Morai"
+      },
+      {
+        "time": "6",
+        "name": "Palavedu Bridge"
+      },
+      {
+        "time": "6.05",
+        "name": "Mittanamalli"
+      },
+      {
+        "time": "6.1",
+        "name": "CRPF Gate"
+      },
+      {
+        "time": "6.18",
+        "name": "Vel Tech Junction"
+      },
+      {
+        "time": "6.19",
+        "name": "Kannadapalayam junction"
+      },
+      {
+        "time": "6.19",
+        "name": "NAZARETH COLLEGE"
+      },
+      {
+        "time": "6.2",
+        "name": "Kovilpadagai"
+      },
+      {
+        "time": "6.25",
+        "name": "Ajeya Stadium"
+      }
+    ]
+  },
+  {
+    "routeNo": "26",
+    "routeName": "TIRUMULAIVAYAL",
+    "stops": [
+      {
+        "time": "6.35",
+        "name": "THIRUMULLAIVOYAL BUS STOP"
+      },
+      {
+        "time": "6.37",
+        "name": "VAISHNAVI NAGAR"
+      },
+      {
+        "time": "6.4",
+        "name": "MURUGAPPA"
+      },
+      {
+        "time": "6.45",
+        "name": "Avadi bus depot"
+      },
+      {
+        "time": "6.48",
+        "name": "Kavarapalayam"
+      },
+      {
+        "time": "6.5",
+        "name": "Sekkadu STATUE"
+      },
+      {
+        "time": "6.52",
+        "name": "GJ HOSPITAL"
+      },
+      {
+        "time": "6.54",
+        "name": "Pattabiram MGR STATUE"
+      },
+      {
+        "time": "6.56",
+        "name": "GANDHI NAGAR"
+      },
+      {
+        "time": "6.58",
+        "name": "NEMILICHERI"
+      }
+    ]
+  },
+  {
+    "routeNo": "27",
+    "routeName": "AVADI CHECK POST",
+    "stops": [
+      {
+        "time": "6.4",
+        "name": "Ponnu Super Market"
+      },
+      {
+        "time": "6.42",
+        "name": "RAMARATHNA STOP"
+      },
+      {
+        "time": "6.43",
+        "name": "Avadi Check Post"
+      },
+      {
+        "time": "6.5",
+        "name": "Hindu college"
+      },
+      {
+        "time": "6.55",
+        "name": "Thandurai"
+      }
+    ]
+  },
+  {
+    "routeNo": "28",
+    "routeName": "AVADI",
+    "stops": [
+      {
+        "time": "6.4",
+        "name": "JB Estate"
+      },
+      {
+        "time": "6.42",
+        "name": "Moorthy Nagar"
+      },
+      {
+        "time": "6.43",
+        "name": "Govarthanagiri"
+      },
+      {
+        "time": "6.44",
+        "name": "Iyankullam"
+      },
+      {
+        "time": "6.45",
+        "name": "Kendriya Vihar paruthipattu(park)"
+      },
+      {
+        "time": "6.46",
+        "name": "MAX"
+      },
+      {
+        "time": "6.48",
+        "name": "Paruthipattu check post"
+      }
+    ]
+  },
+  {
+    "routeNo": "29",
+    "routeName": "TIRUVALLUR 1",
+    "stops": [
+      {
+        "time": "6.18",
+        "name": "COLLECTOR OFFICE"
+      },
+      {
+        "time": "6.2",
+        "name": "MIRA TH"
+      }
+    ]
+  },
+  {
+    "routeNo": "30",
+    "routeName": "TIRUVALLUR 2",
+    "stops": [
+      {
+        "time": "6.1",
+        "name": "GRT"
+      },
+      {
+        "time": "6.11",
+        "name": "LIC"
+      },
+      {
+        "time": "6.15",
+        "name": "Post office"
+      },
+      {
+        "time": "6.18",
+        "name": "Max"
+      },
+      {
+        "time": "6.2",
+        "name": "Old collector office"
+      },
+      {
+        "time": "6.22",
+        "name": "Kakkalur BUS STOP"
+      },
+      {
+        "time": "6.3",
+        "name": "SEVAPET"
+      },
+      {
+        "time": "6.32",
+        "name": "Kandhan kollai"
+      },
+      {
+        "time": "6.35",
+        "name": "AJWA BUS STOP"
+      },
+      {
+        "time": "6.37",
+        "name": "Veppambattu RAILWAY STATION"
+      }
+    ]
+  },
+  {
+    "routeNo": "31",
+    "routeName": "TIRUNIRAVUR",
+    "stops": [
+      {
+        "time": "6.4",
+        "name": "Veppambattu PULIIYA MARAM"
+      },
+      {
+        "time": "6.42",
+        "name": "Vela Theatre"
+      },
+      {
+        "time": "6.45",
+        "name": "Thiruninravur Railway Station"
+      },
+      {
+        "time": "6.47",
+        "name": "THIRUNIRAVUR GANDHI STATUE"
+      },
+      {
+        "time": "6.5",
+        "name": "PANDIYAN RICE MILL"
+      },
+      {
+        "time": "6.52",
+        "name": "Jaya School"
+      },
+      {
+        "time": "6.53",
+        "name": "PRAKASH NAGAR"
+      },
+      {
+        "time": "6.55",
+        "name": "NEMILICHERY"
+      }
+    ]
+  },
+  {
+    "routeNo": "32",
+    "routeName": "KANCHIPURAM 1",
+    "stops": [
+      {
+        "time": "6.05",
+        "name": "GEM NAGAR"
+      },
+      {
+        "time": "6.1",
+        "name": "Collector Office Bus Stop"
+      },
+      {
+        "time": "6.15",
+        "name": "Moongil Mandapam"
+      },
+      {
+        "time": "6.2",
+        "name": "Kanchipuram Bus stand"
+      },
+      {
+        "time": "6.25",
+        "name": "Pookadai chattiram"
+      },
+      {
+        "time": "6.28",
+        "name": "Kammala street"
+      },
+      {
+        "time": "6.3",
+        "name": "New railway station"
+      }
+    ]
+  },
+  {
+    "routeNo": "33",
+    "routeName": "KANCHIPURAM 2",
+    "stops": [
+      {
+        "time": "5.4",
+        "name": "Ayyangarkulam"
+      },
+      {
+        "time": "5.45",
+        "name": "Sevilimedu"
+      },
+      {
+        "time": "5.5",
+        "name": "Orikkai Bus Stop"
+      },
+      {
+        "time": "5.57",
+        "name": "Keeraimandapam"
+      }
+    ]
+  },
+  {
+    "routeNo": "34",
+    "routeName": "ARCOT",
+    "stops": [
+      {
+        "time": "5.3",
+        "name": "Arcot by pass"
+      },
+      {
+        "time": "5.35",
+        "name": "RANIPET"
+      },
+      {
+        "time": "5.35",
+        "name": "Muthukadai"
+      },
+      {
+        "time": "5.4",
+        "name": "Walajapet Bus stand"
+      },
+      {
+        "time": "5.42",
+        "name": "HOUSING BOARD"
+      },
+      {
+        "time": "5.45",
+        "name": "AAA COLLEGE"
+      },
+      {
+        "time": "5.5",
+        "name": "VEDAVALLI SCHOOL"
+      },
+      {
+        "time": "5.55",
+        "name": "Kaveripakkam"
+      },
+      {
+        "time": "6",
+        "name": "Ocheri"
+      },
+      {
+        "time": "6.05",
+        "name": "PERUNGUDI PAKKAM"
+      },
+      {
+        "time": "6.2",
+        "name": "VELLAIGATE"
+      },
+      {
+        "time": "6.25",
+        "name": "MEENAKSHI HOSPITAL"
+      },
+      {
+        "time": "6.35",
+        "name": "RAJAKULAM"
+      },
+      {
+        "time": "6.45",
+        "name": "SANTHAVELLORE"
+      },
+      {
+        "time": "6.5",
+        "name": "Sunguvachatram bus stop"
+      },
+      {
+        "time": "6.55",
+        "name": "Mambakkam sriperumbudur"
+      },
+      {
+        "time": "7",
+        "name": "VADAMANGALAM"
+      }
+    ]
+  },
+  {
+    "routeNo": "35",
+    "routeName": "PADAPAI",
+    "stops": [
+      {
+        "time": "6.5",
+        "name": "SLAMANGALAM"
+      },
+      {
+        "time": "6.55",
+        "name": "Padappai Bus Stop"
+      },
+      {
+        "time": "7",
+        "name": "MAINIMANGALAM"
+      },
+      {
+        "time": "7.05",
+        "name": "Mannivakkam junction"
+      },
+      {
+        "time": "7.1",
+        "name": "MUDICHUR PETROL BUNK"
+      },
+      {
+        "time": "7.12",
+        "name": "CSI CHURCH MUDICHUR"
+      },
+      {
+        "time": "7.15",
+        "name": "Mudichur attai company"
+      },
+      {
+        "time": "7.2",
+        "name": "Kishkindha"
+      },
+      {
+        "time": "7.22",
+        "name": "Tharkas"
+      }
+    ]
+  },
+  {
+    "routeNo": "36",
+    "routeName": "CHENGALPAT",
+    "stops": [
+      {
+        "time": "6",
+        "name": "Chengalpattu GH"
+      },
+      {
+        "time": "6.05",
+        "name": "Rattina Kinnaru"
+      },
+      {
+        "time": "6.1",
+        "name": "Chengalpet new bus stand"
+      },
+      {
+        "time": "6.13",
+        "name": "Chengalpet By-pass"
+      },
+      {
+        "time": "6.18",
+        "name": "Mahindra world city"
+      },
+      {
+        "time": "6.2",
+        "name": "Singaperumal koil"
+      },
+      {
+        "time": "6.25",
+        "name": "Thirutheri"
+      }
+    ]
+  },
+  {
+    "routeNo": "37",
+    "routeName": "MARAIMALAI NAGAR",
+    "stops": [
+      {
+        "time": "6.25",
+        "name": "Maraimalai Nagar Railway Station"
+      },
+      {
+        "time": "6.3",
+        "name": "Maraimalai Nagar"
+      },
+      {
+        "time": "6.32",
+        "name": "Kattankulathur bus stop"
+      },
+      {
+        "time": "6.35",
+        "name": "Potheri bus stop"
+      },
+      {
+        "time": "6.4",
+        "name": "VANDALUR HALL"
+      }
+    ]
+  },
+  {
+    "routeNo": "38",
+    "routeName": "GUDUVANCHERY",
+    "stops": [
+      {
+        "time": "6.3",
+        "name": "SRINIVASAPURAM"
+      },
+      {
+        "time": "6.35",
+        "name": "Guduvanchery"
+      },
+      {
+        "time": "6.39",
+        "name": "Urapakkam"
+      },
+      {
+        "time": "6.39",
+        "name": "Kilambakkam"
+      },
+      {
+        "time": "6.39",
+        "name": "Near Singapore Komalas"
+      },
+      {
+        "time": "6.39",
+        "name": "Ganapathy nagar"
+      },
+      {
+        "time": "6.4",
+        "name": "Urapakkam school bus stop"
+      },
+      {
+        "time": "6.4",
+        "name": "Vandalur Gate"
+      }
+    ]
+  },
+  {
+    "routeNo": "39",
+    "routeName": "KELAMPAKKAM",
+    "stops": [
+      {
+        "time": "6",
+        "name": "Navalur"
+      },
+      {
+        "time": "6.1",
+        "name": "Padur"
+      },
+      {
+        "time": "6.1",
+        "name": "Chettinad college"
+      },
+      {
+        "time": "6.15",
+        "name": "Kelambakkam signal"
+      },
+      {
+        "time": "6.16",
+        "name": "RAJINI STOP"
+      },
+      {
+        "time": "6.2",
+        "name": "PUDHUPAKKAM L BUS STOP"
+      },
+      {
+        "time": "6.28",
+        "name": "Polachery"
+      },
+      {
+        "time": "6.28",
+        "name": "Mambakkam bus stop"
+      },
+      {
+        "time": "6.32",
+        "name": "Keelakottiyur"
+      },
+      {
+        "time": "6.33",
+        "name": "Melakottaiyur bus stop"
+      },
+      {
+        "time": "6.35",
+        "name": "Kandigai"
+      },
+      {
+        "time": "6.4",
+        "name": "Tagore engineering college"
+      },
+      {
+        "time": "6.43",
+        "name": "Kolapakkam bus stop"
+      }
+    ]
+  }
+]
